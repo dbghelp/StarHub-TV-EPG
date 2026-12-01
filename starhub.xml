@@ -753,8 +753,8 @@
 		<icon src="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png?w=341%26h=192" />
 	</programme>
 	<programme channel="102" start="20261201140000 +0000" stop="20261201141500 +0000">
-		<title>My Person</title>
-		<desc>A mother and daughter navigating their love towards each other even through difficult circumstances.</desc>
+		<title>Growing Pains</title>
+		<desc>A young woman’s journey into adulthood is shaped by the guidance of her mentors, revealing what it takes to nurture hope and courage.</desc>
 		<icon src="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png?w=341%26h=192" />
 	</programme>
 	<programme channel="102" start="20261201141500 +0000" stop="20261201151000 +0000">
@@ -1784,7 +1784,7 @@
 	</programme>
 	<programme channel="105" start="20261202133000 +0000" stop="20261202140000 +0000">
 		<title>Ethiroli S23 - EP 36</title>
-		<desc />
+		<desc>How have beauty pageants changed over the years? Ethiroli explores evolving expectations around appearance, confidence, intelligence, social responsibility and judging standards, while also examining how pageants for both women and men are being redefined today.</desc>
 		<icon src="https://poster.starhubgo.com/Linear_channels2/105_1920x1080_HTV.png?w=341%26h=192" />
 	</programme>
 	<programme channel="105" start="20261202140000 +0000" stop="20261202143000 +0000">
@@ -2019,8 +2019,8 @@
 	</programme>
 	<programme channel="106" start="20261202130000 +0000" stop="20261202133000 +0000">
 		<title>Money Mind - EP 32</title>
-		<desc>Money Mind is a weekly magazine programme centering on personal finance. Every week, the programme offers tips on how to grow, save and spend your money wisely.</desc>
-		<icon src="https://poster.starhubgo.com/Linear_channels2/106_1920x1080_HTV.png?w=960%26h=540" />
+		<desc>Money moves to save more before the end of 2026. The risks of buying a cheaper home through pasalo in the Philippines. How a 26-year-old bought a S950,000 Singapore condo on her own.</desc>
+		<icon src="https://poster.starhubgo.com/Linear_channels2/106_1920x1080_HTV.png?w=341%26h=192" />
 	</programme>
 	<programme channel="106" start="20261202133000 +0000" stop="20261202140000 +0000">
 		<title>CNA Correspondent - EP 17</title>
@@ -9787,10 +9787,15 @@
 		<desc>Badminton Weekly discusses about the standout moments from the tour, as well as insights, unforgettable matches and close shaves as players make their final push to become champion in their own right.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235640/Poster?w=960" />
 	</programme>
-	<programme channel="201" start="20261201113000 +0000" stop="20261201160000 +0000">
+	<programme channel="201" start="20261201113000 +0000" stop="20261201150000 +0000">
 		<title>Mosconi Cup 2026</title>
 		<desc>The Mosconi Cup is an annual nine-ball pool tournament contested between teams representing Europe and the United States. Named after American pool legend Willie Mosconi, it is a team event featuring five players per side competing in singles, doubles, and team matches. Each match is a race to five racks, and the first team to reach 11 points wins the cup.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235641/BannerTv?w=341%26h=192" />
+	</programme>
+	<programme channel="201" start="20261201150000 +0000" stop="20261201160000 +0000">
+		<title>In The Frame</title>
+		<desc>Get to know what makes the players tick, stories behind the scenes and deep insights into who the players as they compete on the World Snooker Tour</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235688/Poster?w=960" />
 	</programme>
 	<programme channel="201" start="20261201160000 +0000" stop="20261201210000 +0000">
 		<title>Reyes Cup 2026</title>
@@ -9875,7 +9880,7 @@
 	<programme channel="202" start="20261201000000 +0000" stop="20261201043000 +0000">
 		<title>BWF World Championships 2026 QF Session 2 (Court 1)</title>
 		<desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376776/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422252/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="202" start="20261201043000 +0000" stop="20261201050000 +0000">
 		<title>Invincible 2026</title>
@@ -9885,7 +9890,7 @@
 	<programme channel="202" start="20261201050000 +0000" stop="20261201093000 +0000">
 		<title>BWF World Championships 2026 QF Session 1 (Court 2)</title>
 		<desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376778/BannerTv?w=960%26h=540" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422254/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="202" start="20261201093000 +0000" stop="20261201103000 +0000">
 		<title>The Ultimate Fighter Season 34</title>
@@ -9900,7 +9905,7 @@
 	<programme channel="202" start="20261201110000 +0000" stop="20261201153000 +0000">
 		<title>BWF World Championships 2026 QF Session 2 (Court 2)</title>
 		<desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376781/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422257/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="202" start="20261201153000 +0000" stop="20261201160000 +0000">
 		<title>The Football Review 2026</title>
@@ -9940,7 +9945,7 @@
 	<programme channel="202" start="20261202020000 +0000" stop="20261202063000 +0000">
 		<title>BWF World Championships 2026 QF Session 2 (Court 2)</title>
 		<desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376789/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422265/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="202" start="20261202063000 +0000" stop="20261202070000 +0000">
 		<title>The Football Review 2026</title>
@@ -9970,7 +9975,7 @@
 	<programme channel="202" start="20261202110000 +0000" stop="20261202160000 +0000">
 		<title>BWF World Championships 2026 SF Session 1</title>
 		<desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376795/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422271/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="203" start="20261130160000 +0000" stop="20261130220000 +0000">
 		<title>End of Transmission</title>
@@ -11648,7 +11653,7 @@
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310201/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="221" start="20261201195000 +0000" stop="20261201220000 +0000">
-		<title>Coventry City v Ipswich Town (MW13) (021226)</title>
+		<title>Coventry City v Ipswich Town (MW13)</title>
 		<desc>Live match action from the latest match round of the Premier League, with insight, analysis, and reaction from our expert panel of studio guests.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310202/Poster?w=960" />
 	</programme>
@@ -11674,7 +11679,7 @@
 	</programme>
 	<programme channel="221" start="20261202003000 +0000" stop="20261202010000 +0000">
 		<title>PL STORIES - EP 23</title>
-		<desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping title challenge. From the dressing room to the drama on the pitch, this is the inside story of Villa's pursuit of the first Premier League crown.</desc>
+		<desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping t</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310207/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="221" start="20261202010000 +0000" stop="20261202013000 +0000">
@@ -11689,12 +11694,12 @@
 	</programme>
 	<programme channel="221" start="20261202020000 +0000" stop="20261202023000 +0000">
 		<title>PL STORIES - EP 12</title>
-		<desc>We follow Coventry City as they prepare for a long-awaited return to the Premier League, ending a 25-year absence from English football's top flight. With exclusive access during the club's pre-season training camp in Málaga, we go behind the scenes as players and staff build towards a landmark campaign filled with anticipation and expectation.  Alongside the preparations for the future, we reflect on the remarkable journey that has brought the Sky Blues back to the Premier League. From unforget</desc>
+		<desc>We follow Coventry City as they prepare for a long-awaited return to the Premier League, ending a 25-year absence from English football's top flight. With exclusive access during the club's pre-season training camp in Málaga, we go behind the scenes as pl</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310210/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="221" start="20261202023000 +0000" stop="20261202030000 +0000">
 		<title>PL STORIES - EP 26</title>
-		<desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defining moments of his career. Now managing Coventry City, Lampard reveals how his experiences as a player are shaping his ambitions from the touchline.</desc>
+		<desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defi</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310211/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="221" start="20261202030000 +0000" stop="20261202033000 +0000">
@@ -11709,7 +11714,7 @@
 	</programme>
 	<programme channel="221" start="20261202053000 +0000" stop="20261202060000 +0000">
 		<title>THE BIG INTERVIEW - EP 11</title>
-		<desc>At just 16 years and 361 days old, Rio Ngumoha became Liverpool's youngest ever goalscorer, scoring a 100th minute winner on his Premier League debut at Newcastle. The records kept on falling in the 2025/26 season as the young winger went from wonderkid to first team regular. The East Londoner reflects on his meteoric rise and the importance of family support along the way.</desc>
+		<desc>At just 16 years and 361 days old, Rio Ngumoha became Liverpool's youngest ever goalscorer, scoring a 100th minute winner on his Premier League debut at Newcastle. The records kept on falling in the 2025/26 season as the young winger went from wonderkid t</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310214/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="221" start="20261202060000 +0000" stop="20261202063000 +0000">
@@ -11724,12 +11729,12 @@
 	</programme>
 	<programme channel="221" start="20261202070000 +0000" stop="20261202073000 +0000">
 		<title>PL STORIES - EP 23</title>
-		<desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping title challenge. From the dressing room to the drama on the pitch, this is the inside story of Villa's pursuit of the first Premier League crown.</desc>
+		<desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping t</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310217/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="221" start="20261202073000 +0000" stop="20261202083000 +0000">
 		<title>1-TO-11 - EP 4</title>
-		<desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+		<desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310218/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="221" start="20261202083000 +0000" stop="20261202090000 +0000">
@@ -11739,7 +11744,7 @@
 	</programme>
 	<programme channel="221" start="20261202090000 +0000" stop="20261202093000 +0000">
 		<title>PL STORIES - EP 20</title>
-		<desc>Once the last line of defence, today's goalkeeper is expected to be so much more. From sweeper-keepers to playing out under pressure, we explore the innovations, characters and changing demands that have revolutionised one of football's most fascinating positions.</desc>
+		<desc>Once the last line of defence, today's goalkeeper is expected to be so much more. From sweeper-keepers to playing out under pressure, we explore the innovations, characters and changing demands that have revolutionised one of football's most fascinating p</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310220/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="221" start="20261202093000 +0000" stop="20261202100000 +0000">
@@ -11749,12 +11754,12 @@
 	</programme>
 	<programme channel="221" start="20261202100000 +0000" stop="20261202103000 +0000">
 		<title>THE BIG INTERVIEW - EP 13</title>
-		<desc>Alan Shearer reflects on a childhood where his eye for goal came naturally, and led to a career that ended with him setting a Premier League goalscoring record that remains unchallenged. The former Southampton, Blackburn and Newcastle man explains what makes a great striker, and reveals a piece of advice that he's passed on to a Premier League star of today</desc>
+		<desc>Alan Shearer reflects on a childhood where his eye for goal came naturally, and led to a career that ended with him setting a Premier League goalscoring record that remains unchallenged. The former Southampton, Blackburn and Newcastle man explains what ma</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310222/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="221" start="20261202103000 +0000" stop="20261202110000 +0000">
 		<title>THE BIG INTERVIEW - EP 14</title>
-		<desc>Alex Scott is the star that might never have been. Flying each weekend from his home island of Guernsey to Southampton's academy, Scott's love for the game was truly tested. His persistence in achieving his dream paid off though, and led to the start of a journey that now sees him as one of the Premier League's brightest young talents.</desc>
+		<desc>Alex Scott is the star that might never have been. Flying each weekend from his home island of Guernsey to Southampton's academy, Scott's love for the game was truly tested. His persistence in achieving his dream paid off though, and led to the start of a</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310223/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="221" start="20261202110000 +0000" stop="20261202113000 +0000">
@@ -12402,7 +12407,7 @@
 		<desc>Scotland and the Pumas meet at Allianz Stadium, Twickenham in the 4th place final of this year's Nations Championship.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332184/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="247" start="20261202020000 +0000" stop="20261202035000 +0000">
+	<programme channel="247" start="20261202015000 +0000" stop="20261202035000 +0000">
 		<title>Nations Championship South Africa v France</title>
 		<desc>South Africa and France lock horns at Allianz Stadium, Twickenham in the 2026 Nations Championship Final.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332185/BannerTv?w=341%26h=192" />
@@ -12427,27 +12432,27 @@
 		<desc>A look at some of the best matches in the history of rugby's Six Nations.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154952/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="247" start="20261202083000 +0000" stop="20261202102000 +0000">
+	<programme channel="247" start="20261202083000 +0000" stop="20261202101500 +0000">
 		<title>Nations Championship Fiji v Italy</title>
 		<desc>Fiji and Italy lock horns at Allianz Stadium, Twickenham in the 6th place final of this year's Nations Championship.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332190/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="247" start="20261202102000 +0000" stop="20261202121000 +0000">
+	<programme channel="247" start="20261202101500 +0000" stop="20261202120000 +0000">
 		<title>Nations Championship Ireland v Australia</title>
 		<desc>Ireland and the Wallabies clash at Allianz Stadium, Twickenham in the 3rd place final of this year's Nations Championship.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332191/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="247" start="20261202121000 +0000" stop="20261202124000 +0000">
+	<programme channel="247" start="20261202120000 +0000" stop="20261202123000 +0000">
 		<title>Top 14 Highlights Round 10</title>
 		<desc>Highlights of the latest round from the Top 14.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154955/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="247" start="20261202124000 +0000" stop="20261202143000 +0000">
+	<programme channel="247" start="20261202123000 +0000" stop="20261202142000 +0000">
 		<title>Nations Championship Scotland v Argentina</title>
 		<desc>Scotland and the Pumas meet at Allianz Stadium, Twickenham in the 4th place final of this year's Nations Championship.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332193/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="247" start="20261202143000 +0000" stop="20261202162000 +0000">
+	<programme channel="247" start="20261202142000 +0000" stop="20261202162000 +0000">
 		<title>Nations Championship South Africa v France</title>
 		<desc>South Africa and France lock horns at Allianz Stadium, Twickenham in the 2026 Nations Championship Final.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332194/BannerTv?w=960%26h=540" />
@@ -18813,14 +18818,14 @@
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196861/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="435" start="20261202130000 +0000" stop="20261202133000 +0000">
-		<title>Axian's Street Journey (S1) - EP 1</title>
-		<desc>Stroll through Malaysia historic streets with Axian, taste local cuisines, meet artisans, and discover the stories and flavors of each community.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196780/BannerTv?w=341%26h=192" />
+		<title>Axian's Restaurant Trails (S1) - EP 1</title>
+		<desc>Exploring the cultural significance and exquisite culinary skills of Cantonese restaurants originating from Guangzhou.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062427374/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="435" start="20261202133000 +0000" stop="20261202140000 +0000">
-		<title>Axian's Street Journey (S1) - EP 2</title>
-		<desc>Stroll through Malaysia historic streets with Axian, taste local cuisines, meet artisans, and discover the stories and flavors of each community.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196781/BannerTv?w=960%26h=540" />
+		<title>Axian's Restaurant Trails (S1) - EP 2</title>
+		<desc>Exploring the cultural significance and exquisite culinary skills of Cantonese restaurants originating from Guangzhou.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062427375/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="435" start="20261202140000 +0000" stop="20261202143000 +0000">
 		<title>Jeremy Pang's Asian Kitchen (S1) - EP 3</title>
