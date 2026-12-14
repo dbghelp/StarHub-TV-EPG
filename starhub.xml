@@ -5697,9 +5697,9 @@
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062305503/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="135" start="20261213203000 +0000" stop="20261213233000 +0000">
-		<title>Bigg Boss Tamil S10 - EP 85</title>
-		<desc>Contestants live together under constant camera surveillance, competing in tough tasks and facing public votes to survive eliminations in Bigg Boss Tamil S10.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062426630/BannerTv?w=960%26h=540" />
+		<title>Viruman</title>
+		<desc>An intrepid, good-hearted son fights to make his arrogant, money-minded father pay the price for his sins, which includes his mother's death, and save his brothers from the man's grip.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062557513/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="135" start="20261213233000 +0000" stop="20261214010000 +0000">
 		<title>Super Singer S12 - EP 8</title>
@@ -10721,9 +10721,9 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062383576/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="211" start="20261214224000 +0000" stop="20261215003000 +0000">
-		<title>Women's Super League 2026/27: Everton vs Arsenal</title>
+		<title>Women's Super League 2026/27: Chelsea vs London City Lionesses</title>
 		<desc>BWSL is one of the most-watched leagues in the world and represents the pinnacle of women's professional football in England. A historic expansion will see 14 teams compete for honours.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062383579/BannerTv?w=960%26h=540" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062383615/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="211" start="20261215003000 +0000" stop="20261215022000 +0000">
 		<title>Super Lig 2026/27: Corum vs Amedspor</title>
@@ -10733,7 +10733,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 	<programme channel="211" start="20261215022000 +0000" stop="20261215041000 +0000">
 		<title>Women's Super League 2026/27: Everton vs Arsenal</title>
 		<desc>BWSL is one of the most-watched leagues in the world and represents the pinnacle of women's professional football in England. A historic expansion will see 14 teams compete for honours.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062383600/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062383579/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="211" start="20261215041000 +0000" stop="20261215060000 +0000">
 		<title>Super Lig 2026/27: Eyupspor vs Galatasaray</title>
@@ -28930,18 +28930,8 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="805" start="20261214143000 +0000" stop="20261214150000 +0000">
-		<title>From Phoenix To The World (14/12/26)</title>
-		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
-	</programme>
-	<programme channel="805" start="20261214150000 +0000" stop="20261214153000 +0000">
-		<title>Asian Financial Insight - EP 1289</title>
-		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
-	</programme>
-	<programme channel="805" start="20261214153000 +0000" stop="20261214160000 +0000">
-		<title>News Talk (14/12/26)</title>
+	<programme channel="805" start="20261214143000 +0000" stop="20261214160000 +0000">
+		<title>Xi Jinping Attends the G20 Summit (14/12/26, 2230-0000)</title>
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
@@ -28961,7 +28951,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="805" start="20261214180000 +0000" stop="20261214183000 +0000">
-		<title>The Great Era - EP 1712</title>
+		<title>News On The Hour 0200 (15/12/26)</title>
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
@@ -28981,7 +28971,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="805" start="20261214200000 +0000" stop="20261214203000 +0000">
-		<title>Top View - EP 253</title>
+		<title>News On The Hour 0400 (15/12/26)</title>
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
@@ -29001,7 +28991,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="805" start="20261214220000 +0000" stop="20261214223000 +0000">
-		<title>The Great Era - EP 1712</title>
+		<title>News On The Hour 0600 (15/12/26)</title>
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
@@ -29131,7 +29121,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="805" start="20261215143000 +0000" stop="20261215150000 +0000">
-		<title>From Phoenix To The World (15/12/26)</title>
+		<title>Xi Jinping Attends the G20 Summit (15/12/26, 2230-0000)</title>
 		<desc>Phoenix Chinese Channel offers Chinese viewers across the globe a full range of quality programmes, including long-running favourites covering a broad spectrum of issues from current affairs, exclusive interviews, documentaries and financial analysis to culture and entertainment features.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_926/Logo?w=341%26h=192" />
 	</programme>
@@ -30131,7 +30121,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_39/Logo?w=960%26h=540" />
 	</programme>
 	<programme channel="811" start="20261214191500 +0000" stop="20261214200000 +0000">
-		<title>Tsurube's Salute to Families"Fujimoto Miki in Hachinohe City,Aomori Prefecture"(R)</title>
+		<title>Tsurube's Salute to Families "Fujimoto Miki in Hachinohe City, Aomori Prefecture" (R)</title>
 		<desc>Veteran rakugo storyteller Shofukutei Tsurube travels across Japan with a personality, introducing families they meet along the way.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_39/Logo?w=960%26h=540" />
 	</programme>
@@ -30196,7 +30186,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_39/Logo?w=960%26h=540" />
 	</programme>
 	<programme channel="811" start="20261215010500 +0000" stop="20261215015000 +0000">
-		<title>Tsurube's Salute to Families"Fujimoto Miki in Hachinohe City,Aomori Prefecture"(R)</title>
+		<title>Tsurube's Salute to Families "Fujimoto Miki in Hachinohe City, Aomori Prefecture" (R)</title>
 		<desc>Veteran rakugo storyteller Shofukutei Tsurube travels across Japan with a personality, introducing families they meet along the way.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_39/Logo?w=960%26h=540" />
 	</programme>
@@ -33141,23 +33131,118 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="832" start="20261214170000 +0000" stop="20261214220000 +0000">
-		<title>Information Not Available</title>
-		<desc />
+		<title>Dragon TV Primetime News</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="832" start="20261214220000 +0000" stop="20261215040000 +0000">
-		<title>Information Not Available</title>
-		<desc />
+	<programme channel="832" start="20261214220000 +0000" stop="20261214223000 +0000">
+		<title>New Entertainment</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="832" start="20261215040000 +0000" stop="20261215100000 +0000">
-		<title>Information Not Available</title>
-		<desc />
+	<programme channel="832" start="20261214223000 +0000" stop="20261214230000 +0000">
+		<title>CARE ON THE WAY</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="832" start="20261215100000 +0000" stop="20261215160000 +0000">
-		<title>Information Not Available</title>
-		<desc />
+	<programme channel="832" start="20261214230000 +0000" stop="20261215010000 +0000">
+		<title>Dragon TV Morning News</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215010000 +0000" stop="20261215023000 +0000">
+		<title>A Green Trip</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215023000 +0000" stop="20261215040000 +0000">
+		<title>the city of musicals</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215040000 +0000" stop="20261215043000 +0000">
+		<title>MIDDAY NEWS</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215043000 +0000" stop="20261215044200 +0000">
+		<title>ShanghaiEye</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215044200 +0000" stop="20261215060000 +0000">
+		<title>Future China</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215060000 +0000" stop="20261215063000 +0000">
+		<title>CHINA Now</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215063000 +0000" stop="20261215070000 +0000">
+		<title>Next Station</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215070000 +0000" stop="20261215090000 +0000">
+		<title>the city of musicals</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215090000 +0000" stop="20261215093500 +0000">
+		<title>New Entertainment</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215093500 +0000" stop="20261215100000 +0000">
+		<title>CARE ON THE WAY</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215100000 +0000" stop="20261215110000 +0000">
+		<title>Dragon TV Primetime News</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215110000 +0000" stop="20261215111200 +0000">
+		<title>ShanghaiEye</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215111200 +0000" stop="20261215114000 +0000">
+		<title>CHINA Now</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215114000 +0000" stop="20261215120000 +0000">
+		<title>Next Station</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215120000 +0000" stop="20261215130000 +0000">
+		<title>A Green Trip</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215130000 +0000" stop="20261215140000 +0000">
+		<title>Future China</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215140000 +0000" stop="20261215143000 +0000">
+		<title>New Entertainment</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215143000 +0000" stop="20261215150000 +0000">
+		<title>CARE ON THE WAY</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
+	</programme>
+	<programme channel="832" start="20261215150000 +0000" stop="20261215170000 +0000">
+		<title>the city of musicals</title>
+		<desc>Dragon TV is one of China's leading platforms for TV news and programming with a global vision. By adhering their philosophy "built by news, strengthened by films and series and vitalized by entertainment programs", Dragon TV has become a window into the city of Shanghai.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_832/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="838" start="20261213160000 +0000" stop="20261213163000 +0000">
