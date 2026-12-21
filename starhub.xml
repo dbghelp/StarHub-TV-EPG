@@ -10570,7 +10570,7 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<desc>The world's top 128 darts players compete in a battle for the Sid Waddell Trophy at the prestigious PDC World Darts Championship, with the winner claiming the coveted world title.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062590695/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="210" start="20261221230000 +0000" stop="20261222030000 +0000">
+	<programme channel="210" start="20261221230000 +0000" stop="20261222025000 +0000">
 		<title>2026/27 Paddy Power World Darts Championship</title>
 		<desc>The world's top 128 darts players compete in a battle for the Sid Waddell Trophy at the prestigious PDC World Darts Championship, with the winner claiming the coveted world title.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062590696/BannerTv?w=341%26h=192" />
@@ -11030,10 +11030,15 @@ with clarity, context and journalistic rigor. Each segment goes beyond the headl
 		<desc>The Epic Series is more than just racing - itâ€™s a battle against the elements, the competition, and more so - yourself. A global test of endurance, skill, and sheer willpower. Now, for the first time ever, Race the World takes you behind the scenes of the worldâ€™s most iconic mountain bike stage races.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062633404/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="214" start="20261221070000 +0000" stop="20261221080000 +0000">
+	<programme channel="214" start="20261221070000 +0000" stop="20261221074000 +0000">
 		<title>UEFA Women's Champions League Review 2026/27</title>
 		<desc>Match highlights, interviews and key moments from the League Phase of the UEFA Women's Champions League.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062559583/BannerTv?w=341%26h=192" />
+	</programme>
+	<programme channel="214" start="20261221074000 +0000" stop="20261221080000 +0000">
+		<title>MUTV All The Goals</title>
+		<desc>In this MUTV special, enjoy every goal from this United legend, from 1 yard tap-ins to 30 yard screamers and everything in between.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062653301/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="214" start="20261221080000 +0000" stop="20261221081000 +0000">
 		<title>Bundesliga Goals</title>
@@ -26213,13 +26218,13 @@ their luck around."</desc>
 	</programme>
 	<programme channel="711" start="20261221034500 +0000" stop="20261221040000 +0000">
 		<title>Marketplace Asia</title>
-		<desc>Marketplace Asia covers the macro business trends impacting the region.</desc>
+		<desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335577/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="711" start="20261221040000 +0000" stop="20261221043000 +0000">
 		<title>Well Fed</title>
 		<desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335578/BannerTv?w=341%26h=192" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062653317/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="711" start="20261221043000 +0000" stop="20261221050000 +0000">
 		<title>Inside Africa</title>
@@ -26248,7 +26253,7 @@ their luck around."</desc>
 	</programme>
 	<programme channel="711" start="20261221090000 +0000" stop="20261221100000 +0000">
 		<title>CNN Newsroom</title>
-		<desc>Live context and clarity to the day's top stories from around the world.</desc>
+		<desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335586/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="711" start="20261221100000 +0000" stop="20261221110000 +0000">
