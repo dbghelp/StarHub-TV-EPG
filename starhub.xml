@@ -1753,7 +1753,7 @@
 	</programme>
 	<programme channel="105" start="20261230023000 +0000" stop="20261230030000 +0000">
 		<title>Appa! - EP 1</title>
-		<desc>Appa follows four men at different stages of fatherhood — a new dad battling self-doubt, a divorced father relearning love, a husband trying to be better than his own example, and a grandfather softened by his rebellious grandson — as they stumble through the chaos of family life and discover that being a father isn’t about perfection, but about showing up and growing along the way.</desc>
+		<desc>Retiree Balan sticks to his quiet morning routine, Kishore dodges Radha’s baby fair plans, and David faces a confrontation at his daughter's dance class. A work crisis forces Ravi to bail on a grocery run for Susheela and football, leading him straight to an empty house and an unexpected visitor.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_156/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="105" start="20261230030000 +0000" stop="20261230033000 +0000">
@@ -1833,7 +1833,7 @@
 	</programme>
 	<programme channel="105" start="20261230130000 +0000" stop="20261230133000 +0000">
 		<title>Appa! - EP 2</title>
-		<desc>Appa follows four men at different stages of fatherhood — a new dad battling self-doubt, a divorced father relearning love, a husband trying to be better than his own example, and a grandfather softened by his rebellious grandson — as they stumble through the chaos of family life and discover that being a father isn’t about perfection, but about showing up and growing along the way.</desc>
+		<desc>Ravi’s ongoing work obsession deepens the rift with Nithya and Sumesh, Kishore’s forgotten doctor's appointment sparks tension with Radha, and David learns his ex-wife is seeing someone new. Encouraged to socialise more, Balan sees his quiet routine upended when a mysterious young man shows up at his door.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_156/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="105" start="20261230133000 +0000" stop="20261230140000 +0000">
@@ -11006,12 +11006,12 @@
 		<desc>Relive the best moments of the 2026 Supercars Championship, featuring spectacular overtakes, intense on-track battles and dramatic finishes as the drivers fight for the title.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695094/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="209" start="20261229180000 +0000" stop="20261229231500 +0000">
+	<programme channel="209" start="20261229180000 +0000" stop="20261229231000 +0000">
 		<title>2026 LET: Women's Australia Open</title>
 		<desc>Top female golfers compete across premier international venues, delivering world-class performances, thrilling finishes, and season-long championship drama.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695095/BannerTv?w=341%26h=192" />
 	</programme>
-	<programme channel="209" start="20261229231500 +0000" stop="20261230000000 +0000">
+	<programme channel="209" start="20261229231000 +0000" stop="20261230000000 +0000">
 		<title>2026 WSL Inside Pro Surfing</title>
 		<desc>Be sure to catch the inspirational power of surfing through the 2026 WSL Championship Tour %26 Challenger Series.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695096/BannerTv?w=960%26h=540" />
@@ -11066,15 +11066,20 @@
 		<desc>The next generation of racers take on the famous Guia Circuit in the FIA F4 World Cup - fast, fearless and full of action!</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695106/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="209" start="20261230120000 +0000" stop="20261230130000 +0000">
+	<programme channel="209" start="20261230120000 +0000" stop="20261230125500 +0000">
 		<title>2026 U.S. Women's Open Film</title>
 		<desc>Relive the drama and defining moments of the 2026 U.S. Women's Open as Nelly Korda leads the field in pursuit of one of golf's most prestigious titles at the iconic Riviera Country Club.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695107/BannerTv?w=960%26h=540" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062746768/BannerTv?w=960%26h=540" />
+	</programme>
+	<programme channel="209" start="20261230125500 +0000" stop="20261230134500 +0000">
+		<title>2026 WSL Inside Pro Surfing</title>
+		<desc>Be sure to catch the inspirational power of surfing through the 2026 WSL Championship Tour %26 Challenger Series.</desc>
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695130/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="209" start="20261230134500 +0000" stop="20261230170000 +0000">
-		<title>2026/27 Longines FEI Jumping World Cup Western European League, Mechelen (BEL)</title>
+		<title>2026/27 Longines FEI Jumping World Cup</title>
 		<desc>Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062695109/BannerTv?w=960%26h=540" />
+		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062746770/BannerTv?w=341%26h=192" />
 	</programme>
 	<programme channel="210" start="20261228123000 +0000" stop="20261228163000 +0000">
 		<title>2026/27 Paddy Power World Darts Championship</title>
