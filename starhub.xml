@@ -1661,12 +1661,12 @@
 		<desc>Tamil Seithi focuses primarily on local and international news, information and current affairs. Catch the online news portal at http://seithi.mediacorp.sg/</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_156/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="105" start="20261230160000 +0000" stop="20261231010100 +0000">
+	<programme channel="105" start="20261230160000 +0000" stop="20261231010000 +0000">
 		<title>End of transmission</title>
 		<desc />
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_156/Logo?w=341%26h=192" />
 	</programme>
-	<programme channel="105" start="20261231010100 +0000" stop="20261231013000 +0000">
+	<programme channel="105" start="20261231010000 +0000" stop="20261231013000 +0000">
 		<title>Theerpugal S5 - EP 4</title>
 		<desc>THEERPUGAL is based on local cases and international cases adapted for local viewers. It will feature famous cases of lawyers and the basis on which the verdicts were delivered, and sentences passed. The objective is to give the viewers an insight into the legal process and judiciary. This will be educational and informative. Every week we will feature a high-profile case (preference for criminal cases) and play out the facts of the case. Where appropriate, instances that are crucial to the epis</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_156/Logo?w=341%26h=192" />
@@ -2183,7 +2183,7 @@
 	</programme>
 	<programme channel="106" start="20261231110200 +0000" stop="20261231120000 +0000">
 		<title>The Year Ahead 2027: World</title>
-		<desc>The Year Ahead explores how power, tech, unity and politics could shape 2027, as global rivalry, domestic pressure and fragile alliances set the stage for a volatile future.</desc>
+		<desc>Who will shape the world in 2027? AI, political upheaval and China's next moves could test global alliances and reshape the global order. What lies ahead and what will it mean for the rest of us?</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_184/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="106" start="20261231120000 +0000" stop="20261231123000 +0000">
@@ -2222,8 +2222,8 @@
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_184/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="106" start="20261231150300 +0000" stop="20261231154500 +0000">
-		<title>Who's Driving Now? - EP 2</title>
-		<desc>From delivery vans to air taxis, hosts Justin Ang and Vernon Anthonisz explore how autonomous technology is reshaping cities in China, and what life could look like in a fully driverless world.</desc>
+		<title>The New Locals S2 - EP 4</title>
+		<desc>From El Raval, Filipinos in Barcelona are shaping the city through culture, creativity and community.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_184/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="106" start="20261231154500 +0000" stop="20261231163000 +0000">
@@ -3901,20 +3901,15 @@
 		<desc>Mengisahkan tentang empat orang lelaki yang sentiasa membantu antara satu sama lain untuk menangani kesakitan (lara ati) yang mereka alami dalam kehidupan masing-masing.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062688404/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="123" start="20261231130000 +0000" stop="20261231140000 +0000">
+	<programme channel="123" start="20261231130000 +0000" stop="20261231141500 +0000">
 		<title>Generasi: Perfect 10 - EP 8</title>
 		<desc>Tibanya Hari Kejohanan Kebangsaan, dan Ezie hampir mencapai segala yang pernah dia impikan - namun satu persoalan masih menghantui dirinya: adakah semua ini berbaloi?</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062688405/BannerTv?w=960%26h=540" />
 	</programme>
-	<programme channel="123" start="20261231140000 +0000" stop="20261231153500 +0000">
+	<programme channel="123" start="20261231141500 +0000" stop="20261231160000 +0000">
 		<title>River Runs Red</title>
 		<desc>Apabila anak lelakinya dibunuh, Hakim Charles Coleman mengambil undang-undang di tangannya sendiri demi untuk menuntut keadilan.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062688406/BannerTv?w=341%26h=192" />
-	</programme>
-	<programme channel="123" start="20261231153500 +0000" stop="20261231160500 +0000">
-		<title>Alpha Dreams Unlocked - EP 4</title>
-		<desc>Program berdurasi 30 minit yang memberikan liputan eksklusif tentang aktiviti harian Alpha serta momen-momen menarik mereka setiap hari</desc>
-		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062688407/BannerTv?w=960%26h=540" />
 	</programme>
 	<programme channel="125" start="20261229160000 +0000" stop="20261229163000 +0000">
 		<title>Tu Hi Re Dil Mein - EP 200</title>
@@ -12717,7 +12712,7 @@
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_2224/Logo?w=341%26h=192" />
 	</programme>
 	<programme channel="224" start="20261230192000 +0000" stop="20261230213000 +0000">
-		<title>Newcastle United vs Nottingham Forest (MW18) (311226)</title>
+		<title>Newcastle United vs Nottingham Forest (MW18)</title>
 		<desc>Newcastle have lost nine Premier League home games in 2026, eight of them by a single goal. Defeat against Nottingham Forest would see them lose 10 home league games in a calendar year for the first time since 1957.</desc>
 		<icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062607507/BannerTv?w=341%26h=192" />
 	</programme>
